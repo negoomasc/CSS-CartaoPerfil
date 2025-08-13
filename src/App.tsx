@@ -1,18 +1,31 @@
-// src/App.tsx
 import "./App.css";
+
+// Importando imagens locais
+import milkshake01 from "./assets/milkshake01.jpg";
+import milkshake02 from "./assets/milkshake02.jpg";
+import milkshake03 from "./assets/milkshake03.jpg";
 
 export default function App() {
   return (
-    <div className="card">
-      <img
-        src="https://img.freepik.com/fotos-gratis/mulher-de-cabelo-castanho-longo_1308-179038.jpg?semt=ais_hybrid&w=740&q=80"
-        alt="Foto de perfil"
-        className="profile-img"
-        width="150px"
-      />
-      <h2>Maria Silva</h2>
-      <p>Desenvolvedora Front-end apaixonada por React e CSS.</p>
-      <button className="btn">Seguir</button>
+    <div className="product-list">
+      <div className="product">
+        <img src={milkshake01} alt="Milkshake 01" />
+        <h3>Milkshake 01</h3>
+        <p>R$ 50,00</p>
+        <button>Comprar</button>
+      </div>
+      <div className="product">
+        <img src={milkshake02} alt="Milkshake 02" />
+        <h3>Milkshake 02</h3>
+        <p>R$ 70,00</p>
+        <button>Comprar</button>
+      </div>
+      <div className="product">
+        <img src={milkshake03} alt="Milkshake 03" />
+        <h3>Milkshake 03</h3>
+        <p>R$ 90,00</p>
+        <button>Comprar</button>
+      </div>
     </div>
   );
 }
